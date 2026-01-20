@@ -1,0 +1,102 @@
+body{
+  margin:0;
+  font-family:Poppins, sans-serif;
+  background:#0f172a;
+  color:#e5e7eb;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background:#020617;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+nav a{color:#e5e7eb;text-decoration:none;}
+.logo{color:#38bdf8;}
+.hero{text-align:center;padding:100px 20px;}
+.hero span{color:#38bdf8;}
+.btn{background:#38bdf8;color:#020617;padding:10px 25px;border-radius:25px;text-decoration:none;}
+.section{padding:60px 12%;}
+.light{background:#020617;}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:15px;}
+.skills-grid span{background:#0f172a;padding:10px;border-radius:8px;text-align:center;}
+.project-card{background:#020617;padding:20px;border-radius:10px;margin-bottom:15px;}
+footer{text-align:center;padding:20px;background:#020617;}
+/* ===== Certificates Slider ===== */
+.cert-slider {
+  overflow: hidden;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.cert-track {
+  display: flex;
+  gap: 20px;
+  animation: certScroll 25s linear infinite;
+}
+
+.cert-track img {
+  width: 260px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #38bdf8;
+  background: #020617;
+}
+
+/* Animation */
+@keyframes certScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .cert-track img {
+    width: 200px;
+    height: 140px;
+  }
+}
+/* ===== Contact Section ===== */
+.contact-box {
+  background: #0f172a;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.contact-box p {
+  margin-bottom: 10px;
+}
+
+.contact-box a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+/* ===== Education Section ===== */
+.edu-card {
+  background: #020617;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border-left: 4px solid #38bdf8;
+}
+
+.edu-card h3 {
+  margin-bottom: 5px;
+}
+
+.edu-card span {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
